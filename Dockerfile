@@ -18,7 +18,7 @@ FROM debian:${DEBIAN_VERSION}
 # renovate: datasource=npm packageName=@opencode/cli depName=OpenCode
 ARG OPENCODE_VERSION=2.5.0
 # renovate: datasource=github-releases packageName=jdx/mise depName=mise depType=tool
-ARG MISE_VERSION=v2026.12.5
+ARG MISE_VERSION=v2026.12.6
 
 ENV DEBIAN_FRONTEND=noninteractive \
     HOME=/var/lib/opencode \
