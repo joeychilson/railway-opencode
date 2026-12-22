@@ -16,7 +16,7 @@ ARG DEBIAN_VERSION=trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a08
 FROM debian:${DEBIAN_VERSION}
 
 # renovate: datasource=npm packageName=@opencode/cli depName=OpenCode
-ARG OPENCODE_VERSION=2.6.5
+ARG OPENCODE_VERSION=2.6.6
 # renovate: datasource=github-releases packageName=jdx/mise depName=mise depType=tool
 ARG MISE_VERSION=v2026.12.14
 
